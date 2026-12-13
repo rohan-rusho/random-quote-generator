@@ -1,6 +1,7 @@
 # Random Quote Generator 💬
 
 One quote, right on time — 44 hand-picked quotes on motivation, wisdom, success, life, humor, and love.
+Try it live: https://rohan-rusho.github.io/random-quote-generator/
 
 ## Features
 
